@@ -1,0 +1,37 @@
+# 示例简历
+
+name: 张三
+title: AI 工程师
+contact:
+  email: zhangsan@example.com
+  phone: "13800138000"
+
+summary: 5 年 AI 相关工作经验，擅长 NLP、大模型应用开发。
+
+skills:
+  - Python, Go
+  - PyTorch, TensorFlow
+  - LangChain, LLM 应用开发
+  - Docker, Kubernetes
+  - 分布式系统设计
+
+experience:
+  - company: 某科技公司
+    title: AI 工程师
+    period: 2022 - 至今
+    highlights:
+      - 主导开发企业级 LLM 对话平台，日处理 10 万+ 请求
+      - 设计 RAG 架构，结合搜索引擎提升回答准确率
+      - 负责模型微调与部署（DeepSeek、GPT 系列）
+
+  - company: 某互联网公司
+    title: 算法工程师
+    period: 2020 - 2022
+    highlights:
+      - 开发 NLP 文本分类系统，准确率 97%
+      - 搭建实时数据处理 pipeline
+
+education:
+  degree: 硕士 - 计算机科学
+  school: 某大学
+  year: 2020

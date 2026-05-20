@@ -1,0 +1,15 @@
+services:
+  scraper:
+    build: ./scraper
+    container_name: job-hunter-scraper
+    restart: unless-stopped
+    ports:
+      - 8850:8850
+      # CDP 远程调试端口（仅绑定本机，外部不可访问）
+      - "127.0.0.1:9222:9223"
+    volumes:
+      # 持久化 Chromium 登录态（登录后重启容器不丢失）
+      - ./chrome-profile:/tmp/chrome-profile
+    environment:
+      - CRAWL4AI_CDP_PORT=${CRAWL4AI_CDP_PORT:-9222}
+      - CRAWL4AI_CDP_FWD_PORT=${CRAWL4AI_CDP_FWD_PORT:-9223}
